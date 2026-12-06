@@ -1,0 +1,3 @@
+Setup,Test accuracy,Test loss,Training time (s)
+No clipping,1.0,0.0009950932580977678,4.633493900299072
+clipnorm=1.0,1.0,0.0004115677438676357,4.67942476272583
